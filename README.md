@@ -1,8 +1,8 @@
 # jimmm官网地址
 
-最新地址：[jimmm.life](https://c.jichangs.com/node1)
+最新地址：[jimmm.life](https://c.jichangs.com/jimmm)
 
-备用官网：[47.243.136.138](https://c.jichangs.com/node1)
+备用官网：[47.243.136.138](https://c.jichangs.com/jimmm)
 
 > 可靠的互联网接入方案，一直能用的梯子，快速稳定，瞬间即达……
 
@@ -20,11 +20,11 @@
 
 | 套餐  | 月流量 | 在线设备数 | 峰值速率 | 价格  | 购买  |
 | --- | --- | --- | --- | --- | --- |
-| 特价套餐 | 80 GB | 不限制本人设备数 | 1000M | 100元/年 | [注册订阅](https://c.jichangs.com/node1) |
-| 1号套餐 | 100 GB | 不限制本人设备数 | 1000M | 14元/月 | [注册订阅](https://c.jichangs.com/node1) |
-| 2号套餐 | 200 GB | 不限制本人设备数 | 1000M | 16元/月 | [注册订阅](https://c.jichangs.com/node1) |
-| 3号套餐 | 400 GB | 不限制本人设备数 | 1000M | 23元/月 | [注册订阅](https://c.jichangs.com/node1) |
-| 4号套餐 | 1000 GB | 不限制本人设备数 | 1000M | 39元/月 | [注册订阅](https://c.jichangs.com/node1) |
+| 特价套餐 | 80 GB | 不限制本人设备数 | 1000M | 100元/年 | [注册订阅](https://c.jichangs.com/jimmm) |
+| 1号套餐 | 100 GB | 不限制本人设备数 | 1000M | 14元/月 | [注册订阅](https://c.jichangs.com/jimmm) |
+| 2号套餐 | 200 GB | 不限制本人设备数 | 1000M | 16元/月 | [注册订阅](https://c.jichangs.com/jimmm) |
+| 3号套餐 | 400 GB | 不限制本人设备数 | 1000M | 23元/月 | [注册订阅](https://c.jichangs.com/jimmm) |
+| 4号套餐 | 1000 GB | 不限制本人设备数 | 1000M | 39元/月 | [注册订阅](https://c.jichangs.com/jimmm) |
 
 ### 套餐特点
 
@@ -34,7 +34,7 @@
 *   1000M带宽
 *   在线客服售后保障
 
-[访问jimmm官网订阅套餐](https://c.jichangs.com/node1)
+[访问jimmm官网订阅套餐](https://c.jichangs.com/jimmm)
 
 ---
 
